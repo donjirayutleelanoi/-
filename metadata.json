@@ -1,0 +1,6 @@
+{
+  "name": "Krabi-Krabong Learning Platform",
+  "description": "An interactive digital learning and management system for Krabi-Krabong, supporting students, instructors, and administrators with lesson details, quiz sessions, and video submissions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
